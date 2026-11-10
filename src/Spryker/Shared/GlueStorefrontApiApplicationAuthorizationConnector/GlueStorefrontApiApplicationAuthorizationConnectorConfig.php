@@ -7,9 +7,9 @@
 
 namespace Spryker\Shared\GlueStorefrontApiApplicationAuthorizationConnector;
 
-use Spryker\Shared\Kernel\AbstractBundleConfig;
+use Spryker\Shared\Kernel\AbstractSharedConfig;
 
-class GlueStorefrontApiApplicationAuthorizationConnectorConfig extends AbstractBundleConfig
+class GlueStorefrontApiApplicationAuthorizationConnectorConfig extends AbstractSharedConfig
 {
     /**
      * Specification:
